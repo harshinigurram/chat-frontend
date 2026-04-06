@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ece5dd;
+}
+
+/* Main container */
+.container {
+  max-width: 600px;
+  margin: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background: #075e54;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Chat area */
+.chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+/* Message row */
+.message-row {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+/* Alignments */
+.right {
+  justify-content: flex-end;
+}
+
+.left {
+  justify-content: flex-start;
+}
+
+/* Message bubble */
+.bubble {
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 70%;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Colors */
+.sent {
+  background: #dcf8c6;
+}
+
+.received {
+  background: #ffffff;
+}
+
+/* Time */
+.time {
+  font-size: 10px;
+  text-align: right;
+  margin-top: 5px;
+  color: gray;
+}
+
+/* Buttons */
+.actions {
+  margin-top: 5px;
+  display: flex;
+  gap: 5px;
+}
+
+.actions button {
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete {
+  background: #ff4d4d;
+  color: white;
+}
+
+.pin {
+  background: #ffc107;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  padding: 10px;
+  background: #f0f0f0;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.input-area button {
+  margin-left: 10px;
+  padding: 10px 15px;
+  border-radius: 50%;
+  background: #075e54;
+  color: white;
+  border: none;
+}
+
+/* Pinned section */
+.pinned-box {
+  background: #fff3cd;
+  padding: 10px;
+}
+
+.pinned-item {
+  background: white;
+  padding: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
